@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.hevar901.dahatakam",
+    "sha256_cert_fingerprints": ["FB:9A:7F:01:99:DE:00:F1:F3:30:B8:4C:07:E8:87:06:2C:B7:58:E5:12:A4:3D:61:57:FB:17:B2:FE:47:8B:32"]
+  }
+}]
